@@ -1,0 +1,110 @@
+/* Reset simples */
+* {
+    margin: 30;
+    padding: 200;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, sans-serif;
+    background-image: url('https://i.pinimg.com/736x/7f/62/e0/7f62e049fa45cb1010f10a93d05868f1.jpg');
+    background-size: cover;        /* cobre toda a tela */
+    background-position: center;   /* centraliza a imagem */
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+   
+  }
+  .signature {
+    font-size: 1.2rem;
+    font-family: 'Poppins', 'Courier New', Courier, monospace;  /* fonte personalizada */
+    color: #665db6;                      /* cor vibrante */
+    font-weight: bold;
+    letter-spacing: 1px;                 /* espaçamento entre letras */
+  }
+  
+  .header {
+    text-align: center;
+    margin-bottom: 20px; 
+    background-color: #4f245a;
+    color: #b90047;
+    padding: 10px 0;
+    margin-bottom:20px ;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index: 10000;
+  }
+  
+.header h1 {
+    font-size: 1.8rem;
+    font-family: 'Poppins', sans-serif;
+    color: #12d9f3;
+  }
+  .calculator {
+    width: 300px;
+    background: #222;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+  }
+  
+  #display {
+    width: 100%;
+    height: 70px;
+    border:2px solid #444;
+    border-radius:10px;
+    background: #f1f1f1;
+    color: #122f7e;
+    text-align: right;
+    padding: 70x;
+    font-size: 1.5rem;
+
+  }
+  
+  .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  button {
+    height: 60px;
+    font-size: 1.2rem;
+    border: 1px solid #333;
+    background: #444;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  button:hover {
+    background: #555;
+  }
+  
+  button.operator {
+    background: #c733ec;
+  }
+  
+  button.operator:hover {
+    background: #b90047;
+  }
+  
+  button.equal {
+    grid-column: span 1;
+    background: #547fcf;
+  }
+  
+  button.equal:hover {
+    background: #2ecc71;
+  }
+  
+  button.zero {
+    grid-column: span 2;
+  }
+  
